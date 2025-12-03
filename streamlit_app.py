@@ -128,4 +128,6 @@ if st.button("Predict Next Service Due Date"):
     st.info(
         "This is an estimate based on historical service data for similar vehicles. "
         "Always follow manufacturer recommendations and dealer advice."
+        "By Parminder"
+        
     )
